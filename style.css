@@ -1,0 +1,92 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+/* Nav section  */
+
+.nav-section {
+    border-bottom: 2px solid black;
+    padding: 50px;
+}
+
+pre {
+    font-size: 20px;
+    margin-bottom: -28px;
+}
+
+pre>span {
+    font-weight: bolder;
+}
+
+.search {
+    text-align: center;
+    border: 1px solid #00000000;
+    float: right;
+    border-radius: 8px;
+    padding: 5px;
+    background-color: #f0efef;
+}
+
+.cleardiv {
+    clear: both;
+}
+
+
+
+/* Main Section */
+
+.img {
+    float: left;
+    margin-left: 10px;
+}
+
+.login {
+    float: left;
+    margin-top: 265px;
+    font-size: 25px;
+    margin-left: 40px;
+    line-height: 49px;
+}
+
+.login p {
+    font-size: 14px;
+    color: #bcb5b5;
+}
+
+.login input {
+    border: 1px solid #00000000;
+}
+
+.log {
+    border: 1px solid #00000000;
+    background-color: rgb(133, 14, 14);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.cleardiv {
+    clear: both;
+}
+
+
+/* Footer Section */
+
+footer>div {
+    float: left;
+    width: 304px;
+    height: 180px;
+    padding: 37px;
+    font-size: 12px;
+    background-color: black;
+    color: white;
+    line-height: 26px;
+}
+
+footer>div>h5 {
+    font-size: 14px;
+}
